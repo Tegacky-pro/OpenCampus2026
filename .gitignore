@@ -1,0 +1,7 @@
+# パスワード等の設定ファイル（絶対にGitHubに上げない）
+.env
+
+# Python自動生成ファイル
+__pycache__/
+*.pyc
+*.pyo
